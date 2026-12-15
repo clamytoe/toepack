@@ -66,7 +66,7 @@ Distributed under the terms of the [MIT](https://opensource.org/licenses/MIT) li
 
 ## Issues
 
-If you encounter any problems, please [file an issue](https://github.com/clamytoe/toepack/issues) along with a detailed description.
+If you encounter any problems, please [file an issue](https://github.com/{{cookiecutter.github_account}}/{{cookiecutter.__project_slug}}/issues) along with a detailed description.
 
 ## Changelog
 
