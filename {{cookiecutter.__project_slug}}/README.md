@@ -46,7 +46,7 @@ uv sync --group dev
 uv run {{cookiecutter.__project_slug}}
 ```
 
-The output should be: `Successfully installed your project file: {{cookiecutter.__project_slug}}`
+The output should be: `Project {{cookiecutter.__project_slug}} was installed successfully!`
 
 ## Contributing
 

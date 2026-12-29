@@ -59,14 +59,16 @@ If you accept the defaults to the initial questions, this is what the directory 
 ├── README.md
 ├── environment.yml
 ├── pyproject.toml
-├── tests
-│   ├── __init__.py
-│   └── test_toepack_clone.py
-└── toepack_clone
+├── .env
+├── src
+│   └── toepack_clone
+│       ├── __init__.py
+│       └── app.py
+└── tests
     ├── __init__.py
-    └── app.py
+    └── test_toepack_clone.py
 
-2 directories, 9 files
+3 directories, 10 files
 ```
 
 The **toepack_clone** is the default name of the project and it will change to whatever you enter during that prompt.
@@ -86,6 +88,7 @@ If you encounter any problems, please [file an issue](https://github.com/clamyto
 
 ## Changelog
 
+* **v0.5.2** Moved the project files under the `src` directory for better project structure.
 * **v0.5.1** Modified pyproject.toml to fix dev group declaration.
 * **v0.5.0** Modernized the project to be PEP-621 compliant and added Makefile.
 * **v0.4.4** Updated to use python 3.13, use the main branch, and updated default project name.
@@ -110,7 +113,7 @@ If you encounter any problems, please [file an issue](https://github.com/clamyto
 * **v0.1.0** Initial commit.
 
 [python-version]:https://img.shields.io/badge/python-3.10+-brightgreen.svg
-[latest-version]:https://img.shields.io/badge/version-0.5.1-blue.svg
+[latest-version]:https://img.shields.io/badge/version-0.5.2-blue.svg
 [issues-image]:https://img.shields.io/github/issues/clamytoe/toepack.svg
 [issues-url]:https://github.com/clamytoe/toepack/issues
 [fork-image]:https://img.shields.io/github/forks/clamytoe/toepack.svg
